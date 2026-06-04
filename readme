@@ -1,0 +1,143 @@
+# 🖐️ Hand Gesture Controlled Ball
+
+## 📌 Overview
+
+Hand Gesture Controlled Ball is a Computer Vision project that enables users to control a virtual ball using hand movements captured through a webcam. The project uses real-time hand tracking and gesture recognition to create an interactive and touch-free user experience.
+
+---
+
+## 🚀 Features
+
+* Real-Time Hand Tracking
+* Webcam-Based Interaction
+* Gesture-Controlled Ball Movement
+* Smooth User Experience
+* Interactive Computer Vision Application
+* Human-Computer Interaction Project
+
+---
+
+## 🛠️ Technologies Used
+
+### Programming Language
+
+* Python
+
+### Libraries
+
+* OpenCV
+* MediaPipe
+* NumPy
+* Pygame
+
+---
+
+## 📂 Project Structure
+
+```text
+Hand-Gesture-Controlled-Ball/
+├── app.py
+├── requirements.txt
+├── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/SangramPardhe/Hand-Gesture-Controlled-Ball.git
+```
+
+### Navigate to Project Folder
+
+```bash
+cd Hand-Gesture-Controlled-Ball
+```
+
+### Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Run the Project
+
+```bash
+python app.py
+```
+
+---
+
+## 🎮 How It Works
+
+1. The webcam captures live video.
+2. MediaPipe detects hand landmarks in real time.
+3. Hand position is tracked continuously.
+4. The virtual ball follows the detected hand movement.
+5. Users can control the ball without using a mouse or keyboard.
+
+##
+
+---
+
+## 🎯 Project Objectives
+
+* Learn Computer Vision concepts.
+* Implement Real-Time Hand Tracking.
+* Build an Interactive Gesture-Controlled Application.
+* Explore Human-Computer Interaction using AI.
+
+---
+
+## 💡 Skills Demonstrated
+
+* Python Programming
+* OpenCV
+* MediaPipe
+* Pygame
+* Computer Vision
+* Gesture Recognition
+* Real-Time Object Tracking
+* Problem Solving
+
+---
+
+## 🔮 Future Enhancements
+
+* Multiple Gesture Controls
+* Gesture-Based Games
+* Virtual Drawing Board
+* AI Gesture Classification
+* Gesture-Controlled Presentation System
+
+---
+
+## 📋 Requirements
+
+```text
+opencv-python
+mediapipe
+numpy
+pygame
+```
+
+---
+
+## 👨‍💻 Author
+
+**Sangram Sachin Pardhe**
+
+📧 Email: [sangramparadhe2006@gmail.com](mailto:sangramparadhe@gmail.com)
+
+🔗 LinkedIn: https://www.linkedin.com/in/sangram-pardhe-0404a3317/
+
+💻 GitHub: https://github.com/SangramPardhe
+
+---
+
+## 📄 License
+
+This project is developed for educational and learning purposes.
